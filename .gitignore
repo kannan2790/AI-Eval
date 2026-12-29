@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_db/
+evals/output/
+node_modules/
+PROJECT_TRACKER.md
+README.md
