@@ -7,3 +7,4 @@ evals/output/
 node_modules/
 PROJECT_TRACKER.md
 README.md
+.venv
